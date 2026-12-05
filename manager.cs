@@ -5,15 +5,15 @@ class Program
 {
     static void Main()
     {
-        Console.Write("website ");
+        Console.Write("website..");
         string website = Console.ReadLine();
 
-        Console.Write("password ");
+        Console.Write("password..");
         string password = Console.ReadLine();
 
         File.AppendAllText("passwords.txt",
             website + " - " + password + Environment.NewLine);
 
-        Console.WriteLine("password ok ");
+        Console.WriteLine("password okey.. ");
     }
 }
