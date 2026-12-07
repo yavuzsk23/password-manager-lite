@@ -3,7 +3,7 @@
 ## English
 A simple C# console application that takes website and password inputs from the user and saves them into a `passwords.txt` file.
 
-### Usage
+#### Usage
 1. Run the program.
 2. Enter the website name and press `Enter`.
 3. Enter the password and press `Enter`.
@@ -14,7 +14,7 @@ A simple C# console application that takes website and password inputs from the 
 ## Deutsch
 Eine einfache C#-Konsolenanwendung, die Website- und Passwortdaten vom Benutzer abfragt und in der Datei `passwords.txt` speichert.
 
-### Verwendung
+#### Verwendung
 1. Starten Sie das Programm.
 2. Geben Sie den Namen der Website ein und drücken Sie `Enter`.
 3. Geben Sie das Passwort ein und drücken Sie `Enter`.
@@ -25,7 +25,7 @@ Eine einfache C#-Konsolenanwendung, die Website- und Passwortdaten vom Benutzer 
 ## Türkçe
 Kullanıcıdan web sitesi ve şifre bilgisini alarak `passwords.txt` dosyasına kaydeden basit bir C# konsol uygulamasıdır.
 
-### Kullanım
+#### Kullanım
 1. Programı çalıştırın.
 2. Web sitesi adını girin ve `Enter` tuşuna basın.
 3. Şifreyi girin ve `Enter` tuşuna basın.
