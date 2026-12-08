@@ -1,6 +1,6 @@
 
 
-## English
+## English.
 A simple C# console application that takes website and password inputs from the user and saves them into a `passwords.txt` file.
 
 #### Usage
@@ -11,7 +11,7 @@ A simple C# console application that takes website and password inputs from the 
 
 
 
-## Deutsch
+## Deutsch.
 Eine einfache C#-Konsolenanwendung, die Website- und Passwortdaten vom Benutzer abfragt und in der Datei `passwords.txt` speichert.
 
 #### Verwendung
@@ -22,7 +22,7 @@ Eine einfache C#-Konsolenanwendung, die Website- und Passwortdaten vom Benutzer 
 
 
 
-## Türkçe
+## Türkçe.
 Kullanıcıdan web sitesi ve şifre bilgisini alarak `passwords.txt` dosyasına kaydeden basit bir C# konsol uygulamasıdır.
 
 #### Kullanım
